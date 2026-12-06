@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="saiyanpower"
+version="1.0.0"
+displayName="Saiyan Power"
+description='''
+Upgrade Strength, Resistance, Speed and Health, unlock flight, Kaioken and Super Saiyan 1
+with Kamehameha, Genkidama and Ki Blasts.
+'''
+
+[[dependencies.saiyanpower]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.saiyanpower]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

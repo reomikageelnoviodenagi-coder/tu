@@ -1,0 +1,21 @@
+{
+  "key.categories.saiyanpower": "Saiyan Power",
+  "key.saiyanpower.menu": "Open Power Menu",
+  "key.saiyanpower.ssj": "Super Saiyan (toggle)",
+  "key.saiyanpower.kaioken": "Kaioken (toggle)",
+  "key.saiyanpower.kamehameha": "Kamehameha",
+  "key.saiyanpower.ki_blast": "Ki Blasts",
+  "key.saiyanpower.genkidama": "Genkidama",
+  "entity.saiyanpower.ki_blast": "Ki Blast",
+  "entity.saiyanpower.genkidama": "Genkidama",
+  "key.saiyanpower.ssj4": "Super Saiyan 4 (toggle)",
+  "key.saiyanpower.dragon_fist": "Dragon Fist (SSJ4)",
+  "key.saiyanpower.meteor": "Meteor Smash (SSJ4)",
+  "entity.saiyanpower.kamehameha": "Kamehameha",
+  "entity.saiyanpower.dragon_fist": "Dragon Fist",
+  "entity.saiyanpower.meteor": "Meteor",
+  "key.saiyanpower.ssj3": "Super Saiyan 3 (toggle)",
+  "key.saiyanpower.barrage": "Punches Barrage (SSJ3)",
+  "entity.saiyanpower.mega_genkidama": "Genkidama",
+  "entity.saiyanpower.punch_barrage": "Punches Barrage"
+}
